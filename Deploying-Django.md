@@ -1,7 +1,3 @@
-## Deploying Django
-
-***
-
 These are only the step I followed to deploy in heroku, once my Django app was ready and had all the necessary changes to be deployed. A good guide that can help you with getting your Django app ready for heroku can be found in [medium](https://medium.com/@selfengineeredd/step-by-step-guide-on-how-to-deploy-a-django-app-to-heroku-c28d746043ee).
 
 Just remember not to include a pytorch for cuda version in the requirements as it is not necessary any more at this stage, and it will take too much space.
