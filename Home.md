@@ -8,4 +8,4 @@ For building this application I used four differnt parts:
 2.  Building and training a CNN model that predicts digits.
 3.  An answer set program that solves the sudoku given the predicted digits, and their location in the grid.
 4.  A Django web application constructed using the parts above.  
-5.  Deploying the Django app in heroku. [Steps here](readme_links/deploying.md)
+5.  Deploying the Django app in heroku. [Steps here](https://github.com/Rociogomezbardon/web_sudoku_solver/wiki/deploying-django)
