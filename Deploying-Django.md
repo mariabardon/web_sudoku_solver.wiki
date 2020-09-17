@@ -6,18 +6,18 @@ The steps that I followed to deploy  my app are these:
 1. Create heroku app following steps above
 2. Set aws credentials as enviromental variables [here](https://devcenter.heroku.com/articles/config-vars)
 3. Commit and push my app to heroku master.
-$git add .
-$git push heroku master
+> $git add .
+> $git push heroku master
 4. Create a jvm buildpack in heroku [here](https://elements.heroku.com/buildpacks/heroku/heroku-buildpack-jvm-common)
-$ heroku buildpacks:add --index 2 heroku/jvm
+> $ heroku buildpacks:add --index 2 heroku/jvm
 5. Commit and push without changes to heroku:
-$git commit --allow-empty -m "Deploy again"
-$git push heroku master
+> $git commit --allow-empty -m "Deploy again"
+> $git push heroku master
 
-or simply
+> or simply
 
-$heroku restart --app app_name
+> $heroku restart --app app_name
 
 6. Change my dyno to hobby on the web console
 7. Set the WEB_CONCURRENCY variable to 3 in heroku [here](https://devcenter.heroku.com/articles/python-gunicorn)
-$heroku config:set WEB_CONCURRENCY=3
+> $heroku config:set WEB_CONCURRENCY=3
