@@ -1,5 +1,3 @@
-### My Sudoku Solver App
-
 This is a repo holding the code for [my first application](sudoku.rociogomez.com). The application will let you upload the image of a sudoku that has not been solved yet, and it will give you a solution. The image can be taken from a magazine or newspaper with your phone and uploaded directly to the app. You can turn the image if necessary, and then press the Solve button. 
 
 For building this application I used four differnt parts:
